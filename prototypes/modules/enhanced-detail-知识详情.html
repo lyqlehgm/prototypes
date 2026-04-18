@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>增强版 - 知识详情</title>
+  <link rel="stylesheet" href="../assets/enhanced.css" />
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-badge">K</div><div><h1>知识详情</h1><small>二级页面</small></div></div>
+    <div class="nav-section">导航</div>
+    <nav class="nav">
+      <a href="enhanced-03-知识库.html">返回知识库</a>
+      <a class="active" href="#">知识详情</a>
+      <a href="enhanced-detail-任务详情.html">任务详情</a>
+    </nav>
+  </aside>
+  <main class="main">
+    <section class="page-header">
+      <div>
+        <h2>知识详情 · 交付物审批流程设计规范</h2>
+        <p>展示知识来源、状态、摘要、正文结构、审核记录和上下文注入记录，便于讲清知识沉淀闭环。</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn primary">加入任务上下文</button>
+        <button class="btn">提交审核</button>
+      </div>
+    </section>
+
+    <section class="grid cols-4">
+      <div class="card kpi"><span class="label">状态</span><span class="value">已发布</span><span class="trend up">可被检索与注入</span></div>
+      <div class="card kpi"><span class="label">来源</span><span class="value">任务归档</span><span class="trend up">自动生成</span></div>
+      <div class="card kpi"><span class="label">检索命中</span><span class="value">126</span><span class="trend up">近7天</span></div>
+      <div class="card kpi"><span class="label">注入次数</span><span class="value">39</span><span class="trend up">与审批/任务模块强相关</span></div>
+    </section>
+
+    <section class="panel-split" style="margin-top:18px;">
+      <div>
+        <div class="card">
+          <h3>知识元信息</h3>
+          <table class="table">
+            <tbody>
+              <tr><td>分类</td><td>流程制度</td></tr>
+              <tr><td>标签</td><td>审批 / 评审 / 交付 / 归档</td></tr>
+              <tr><td>适用范围</td><td>全局</td></tr>
+              <tr><td>审核人</td><td>平台管理员</td></tr>
+              <tr><td>发布时间</td><td>2026-04-18 11:09</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card" style="margin-top:16px;">
+          <h3>摘要与正文结构</h3>
+          <div class="list">
+            <div class="list-item"><strong>摘要</strong><small>定义交付物从提交审批、自动分发评审、汇总意见、最终决策到知识归档的完整流程。</small></div>
+            <div class="list-item"><strong>章节结构</strong><small>1. 审批入口 2. 分发规则 3. 评审意见 4. 决策规则 5. 知识归档触发</small></div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="drawer-mock">
+          <h3>审核与注入记录</h3>
+          <div class="timeline">
+            <div class="timeline-item"><strong>11:03</strong><small>由任务归档自动生成知识草稿。</small></div>
+            <div class="timeline-item"><strong>11:06</strong><small>平台管理员审核通过。</small></div>
+            <div class="timeline-item"><strong>11:12</strong><small>任务中心模块注入此知识，用于设计状态流转。</small></div>
+            <div class="timeline-item"><strong>11:18</strong><small>审批详情页面注入此知识，用于展示链路说明。</small></div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px;">
+          <h3>可执行动作</h3>
+          <div class="header-actions">
+            <button class="btn primary">加入当前任务上下文</button>
+            <button class="btn">编辑知识</button>
+            <button class="btn danger">下线知识</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

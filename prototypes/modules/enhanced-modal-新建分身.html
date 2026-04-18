@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>增强版 - 新建分身弹窗</title><link rel="stylesheet" href="../assets/enhanced.css" /></head>
+<body>
+<div class="main" style="max-width:980px;margin:0 auto;padding-top:40px;">
+  <section class="page-header"><div><h2>弹窗 Mock · 新建分身</h2><p>用于展示创建分身时的字段、校验、授权和风险提示。</p></div><div class="header-actions"><a class="btn" href="enhanced-01-员工与分身管理.html">返回模块页</a></div></section>
+  <div class="card" style="max-width:860px;margin:0 auto;">
+    <h3>创建分身</h3>
+    <div class="form-grid">
+      <div class="field"><label>分身名称 *</label><input value="平台研发分身B" /></div>
+      <div class="field"><label>所属员工 *</label><select><option>张晨</option></select></div>
+      <div class="field"><label>分身类型 *</label><select><option>研发型</option></select></div>
+      <div class="field"><label>模型策略 *</label><select><option>高推理</option></select></div>
+      <div class="field"><label>默认技能包</label><select><option>研发标准包</option></select></div>
+      <div class="field"><label>风险等级</label><select><option>中</option></select></div>
+      <div class="field" style="grid-column:1 / -1;"><label>角色描述 *</label><textarea>负责企业AI自动化平台的模块设计、数据建模、原型输出与接口拆分。</textarea></div>
+    </div>
+    <div class="callout" style="margin-top:14px;">校验规则：分身名称必填且不可重复；若风险等级为“高”，创建后默认进入待审批状态。</div>
+    <div class="header-actions" style="margin-top:16px;"><button class="btn primary">确认创建</button><button class="btn">保存草稿</button><button class="btn danger">取消</button></div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>企业AI自动化平台 - 页面原型总览</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">AI</div>
+        <div>
+          <h1>企业AI自动化平台</h1>
+          <small>页面原型导航</small>
+        </div>
+      </div>
+      <div class="nav-section">模块导航</div>
+      <nav class="nav">
+        <a class="active" href="index.html">总览首页</a>
+        <a href="modules/01-员工与分身管理.html">01 员工与分身管理</a>
+        <a href="modules/02-任务中心.html">02 任务中心</a>
+        <a href="modules/03-知识库.html">03 知识库</a>
+        <a href="modules/04-技能管理.html">04 技能管理</a>
+        <a href="modules/05-分身协作.html">05 分身协作</a>
+        <a href="modules/06-交付物审批.html">06 交付物审批</a>
+        <a href="modules/07-远程工具驱动.html">07 远程工具驱动</a>
+        <a href="modules/08-驱动与触发.html">08 驱动与触发</a>
+        <a href="modules/09-通知与报告.html">09 通知与报告</a>
+        <a href="modules/11-系统管理.html">11 系统管理</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <section class="page-header">
+        <div>
+          <h2>企业AI自动化平台原型总览</h2>
+          <p>基于《企业AI自动化平台解决方案》生成的 HTML 页面原型，覆盖核心功能模块、关键看板、表单、列表与流程页面。</p>
+        </div>
+        <div class="header-actions">
+          <a class="btn primary" href="modules/02-任务中心.html">查看核心任务流</a>
+          <a class="btn" href="../企业AI自动化平台解决方案.md">查看原方案</a>
+        </div>
+      </section>
+
+      <section class="grid cols-4">
+        <div class="card kpi"><span class="label">原型页面数</span><span class="value">10</span><span class="trend up">覆盖 9 大模块 + 首页</span></div>
+        <div class="card kpi"><span class="label">优先支持</span><span class="value">P0 / P1</span><span class="trend up">兼顾关键业务闭环</span></div>
+        <div class="card kpi"><span class="label">核心闭环</span><span class="value">任务→执行→审批→知识沉淀</span><span class="trend up">符合方案主线</span></div>
+        <div class="card kpi"><span class="label">适用阶段</span><span class="value">售前 / 立项 / 评审</span><span class="trend warn">可继续细化为交互稿</span></div>
+      </section>
+
+      <section class="card hero" style="margin-top:18px;">
+        <h3>原型设计原则</h3>
+        <div class="grid cols-3" style="margin-top:14px;">
+          <div>
+            <div class="badge blue">业务闭环</div>
+            <p style="margin-top:10px;">每个页面都围绕“人、分身、任务、知识、审批、工具、通知”这些核心对象来组织。</p>
+          </div>
+          <div>
+            <div class="badge purple">管理可视化</div>
+            <p style="margin-top:10px;">大量使用看板、KPI、状态流、列表和时间线，便于领导层快速理解系统价值。</p>
+          </div>
+          <div>
+            <div class="badge green">落地导向</div>
+            <p style="margin-top:10px;">页面结构尽量贴近真实企业后台，方便继续演进成产品 PRD、Figma 或前端页面。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid cols-2" style="margin-top:18px;">
+        <div class="card">
+          <h3>模块覆盖清单</h3>
+          <table class="table">
+            <thead>
+              <tr><th>模块</th><th>原型重点</th><th>入口</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>员工与分身管理</td><td>员工档案、分身画像、授权与模型配置</td><td><a href="modules/01-员工与分身管理.html">打开页面</a></td></tr>
+              <tr><td>任务中心</td><td>项目看板、任务拆解、任务流转与分派</td><td><a href="modules/02-任务中心.html">打开页面</a></td></tr>
+              <tr><td>知识库</td><td>知识采集、审核、检索、上下文注入</td><td><a href="modules/03-知识库.html">打开页面</a></td></tr>
+              <tr><td>技能管理</td><td>技能注册、授权、编排与调用统计</td><td><a href="modules/04-技能管理.html">打开页面</a></td></tr>
+              <tr><td>分身协作</td><td>会议、求助、投票、交接流程</td><td><a href="modules/05-分身协作.html">打开页面</a></td></tr>
+              <tr><td>交付物审批</td><td>提交审批、评审分发、最终决策</td><td><a href="modules/06-交付物审批.html">打开页面</a></td></tr>
+              <tr><td>远程工具驱动</td><td>服务器、工具注册、任务下发、执行日志</td><td><a href="modules/07-远程工具驱动.html">打开页面</a></td></tr>
+              <tr><td>驱动与触发</td><td>IM、邮件、Web、Webhook、定时策略</td><td><a href="modules/08-驱动与触发.html">打开页面</a></td></tr>
+              <tr><td>通知与报告</td><td>消息订阅、自动报告、统计看板</td><td><a href="modules/09-通知与报告.html">打开页面</a></td></tr>
+              <tr><td>系统管理</td><td>角色权限、组织架构、日志审计、模型配置</td><td><a href="modules/11-系统管理.html">打开页面</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card">
+          <h3>推荐演示路径</h3>
+          <div class="timeline">
+            <div class="timeline-item"><strong>1. 先看总览首页</strong><small>向决策层解释平台定位、价值和模块边界。</small></div>
+            <div class="timeline-item"><strong>2. 进入任务中心</strong><small>展示平台如何把项目拆解、分派、执行与追踪。</small></div>
+            <div class="timeline-item"><strong>3. 连接知识库与技能管理</strong><small>说明分身不是“裸模型”，而是受知识和技能驱动。</small></div>
+            <div class="timeline-item"><strong>4. 演示审批与协作</strong><small>体现质量管控、评审机制与组织级协同能力。</small></div>
+            <div class="timeline-item"><strong>5. 最后看系统管理</strong><small>回应企业客户最关心的权限、审计和模型治理问题。</small></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="footer-note">说明：当前为静态 HTML 原型，重点是信息架构与模块布局，不含真实后端联动与高保真交互。</div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>增强版 - 知识库</title>
+  <link rel="stylesheet" href="../assets/enhanced.css" />
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-badge">03</div><div><h1>知识库</h1><small>增强版页面</small></div></div>
+    <div class="nav-section">导航</div>
+    <nav class="nav">
+      <a href="../enhanced-index.html">返回增强总览</a>
+      <a class="active" href="#">知识库</a>
+      <a href="enhanced-04-技能管理.html">技能管理</a>
+      <a href="enhanced-09-通知与报告.html">通知与报告</a>
+    </nav>
+  </aside>
+  <main class="main">
+    <section class="page-header"><div><h2>知识采集与检索中心</h2><p>覆盖知识导入、审核、语义检索、上下文注入与目录治理，体现组织知识沉淀闭环。</p></div><div class="header-actions"><button class="btn primary">上传知识</button><button class="btn">新建条目</button></div></section>
+    <section class="grid cols-4">
+      <div class="card kpi"><span class="label">知识总量</span><span class="value">12,480</span><span class="trend up">本周新增 426</span></div>
+      <div class="card kpi"><span class="label">待审核</span><span class="value">38</span><span class="trend warn">自动归档待确认</span></div>
+      <div class="card kpi"><span class="label">检索命中率</span><span class="value">87%</span><span class="trend up">语义检索优化中</span></div>
+      <div class="card kpi"><span class="label">上下文注入次数</span><span class="value">2,061</span><span class="trend up">今日累计</span></div>
+    </section>
+    <section class="panel-split" style="margin-top:18px;">
+      <div>
+        <div class="card">
+          <div class="toolbar"><input class="search" placeholder="搜索标题 / 标签 / 关键问题" /><select><option>全部范围</option></select><select><option>语义检索</option></select><button class="btn">检索</button></div>
+          <table class="table"><thead><tr><th>标题</th><th>分类</th><th>状态</th><th>相似度</th><th>操作</th></tr></thead><tbody>
+            <tr><td><a href="enhanced-detail-知识详情.html">交付物审批流程设计规范</a></td><td>流程制度</td><td><span class="badge green">已发布</span></td><td>0.93</td><td>查看 / 注入上下文</td></tr>
+            <tr><td>任务状态机设计说明</td><td>研发规范</td><td><span class="badge green">已发布</span></td><td>0.87</td><td>查看 / 收藏</td></tr>
+            <tr><td>生产工具审批边界说明</td><td>安全规范</td><td><span class="badge orange">待审核</span></td><td>0.79</td><td>审核 / 编辑</td></tr>
+          </tbody></table>
+        </div>
+        <div class="card" style="margin-top:16px;"><h3>审核队列</h3><div class="list"><div class="list-item"><strong>《一期PRD终稿》自动提炼知识草稿</strong><small>来源：任务归档 ｜ 提交时间：11:08 ｜ 当前状态：待审核</small></div><div class="list-item"><strong>《审批评审规则V2》</strong><small>来源：手工录入 ｜ 审核人：平台管理员</small></div></div></div>
+      </div>
+      <div>
+        <div class="drawer-mock"><h3>知识详情 / 上下文注入</h3><div class="list"><div class="list-item"><strong><a href="enhanced-detail-知识详情.html">知识摘要</a></strong><small>定义交付物从提交、分发、评审到归档的完整流程，以及高风险场景的人工介入规则。</small></div><div class="list-item"><strong>标签</strong><small>审批 / 流程 / 评审 / 知识归档</small></div><div class="list-item"><strong>适用任务</strong><small>审批流设计、交付物评审、知识沉淀自动化 ｜ <a href="enhanced-flow-知识生命周期.html">查看知识生命周期</a></small></div></div><div class="header-actions" style="margin-top:14px;"><a class="btn primary" href="enhanced-detail-知识详情.html">加入当前任务上下文</a><button class="btn">收藏</button></div></div>
+        <div class="card" style="margin-top:16px;"><h3>采集面板</h3><div class="form-grid"><div class="field"><label>导入方式</label><select><option>上传文档</option></select></div><div class="field"><label>分类</label><select><option>流程制度</option></select></div><div class="field"><label>审核策略</label><select><option>提交审核</option></select></div><div class="field"><label>来源项目</label><select><option>企业AI自动化平台一期</option></select></div><div class="field" style="grid-column:1 / -1;"><label>摘要</label><textarea>从审批相关文档中提炼流程规则和评审意见格式。</textarea></div></div></div>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

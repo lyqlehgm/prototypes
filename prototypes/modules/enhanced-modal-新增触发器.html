@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>增强版 - 新增触发器弹窗</title><link rel="stylesheet" href="../assets/enhanced.css" /></head>
+<body>
+<div class="main" style="max-width:980px;margin:0 auto;padding-top:40px;">
+  <section class="page-header"><div><h2>弹窗 Mock · 新增触发器</h2><p>展示触发器的接入方式、条件规则、绑定分身与动作定义。</p></div><div class="header-actions"><a class="btn" href="enhanced-08-驱动与触发.html">返回模块页</a></div></section>
+  <div class="card" style="max-width:860px;margin:0 auto;">
+    <h3>新增触发器</h3>
+    <div class="form-grid">
+      <div class="field"><label>触发器名称 *</label><input value="每周一项目周报生成" /></div>
+      <div class="field"><label>触发类型 *</label><select><option>定时任务</option></select></div>
+      <div class="field"><label>绑定分身 *</label><select><option>项目经理分身</option></select></div>
+      <div class="field"><label>执行动作 *</label><select><option>生成报告并推送</option></select></div>
+      <div class="field"><label>cron 表达式</label><input value="0 0 9 ? * MON *" /></div>
+      <div class="field"><label>通知渠道</label><select><option>飞书群 + 邮件</option></select></div>
+      <div class="field" style="grid-column:1 / -1;"><label>条件与说明</label><textarea>每周一上午 9 点汇总所有进行中项目状态，生成周报并发到管理群。</textarea></div>
+    </div>
+    <div class="callout" style="margin-top:14px;">规则：Webhook 类型必须填写签名配置；定时任务需先通过试跑校验后才能启用。</div>
+    <div class="header-actions" style="margin-top:16px;"><button class="btn primary">保存并试跑</button><button class="btn">仅保存</button><button class="btn danger">取消</button></div>
+  </div>
+</div>
+</body></html>

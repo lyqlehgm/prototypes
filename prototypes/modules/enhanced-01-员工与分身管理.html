@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>增强版 - 员工与分身管理</title>
+  <link rel="stylesheet" href="../assets/enhanced.css" />
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-badge">01</div><div><h1>员工与分身</h1><small>增强版页面</small></div></div>
+    <div class="nav-section">导航</div>
+    <nav class="nav">
+      <a href="../enhanced-index.html">返回增强总览</a>
+      <a class="active" href="#">员工与分身管理</a>
+      <a href="enhanced-02-任务中心.html">任务中心</a>
+      <a href="enhanced-06-交付物审批.html">交付物审批</a>
+    </nav>
+  </aside>
+  <main class="main">
+    <section class="page-header">
+      <div>
+        <h2>员工与数字分身管理台</h2>
+        <p>支持员工检索、组织同步、分身创建、模板导入、权限授权和风险控制，适合作为平台第一入口模块演示。</p>
+      </div>
+      <div class="header-actions">
+        <a class="btn primary" href="enhanced-modal-新建分身.html">+ 新建分身</a>
+        <a class="btn" href="enhanced-detail-分身详情.html">同步组织架构 / 查看详情</a>
+      </div>
+    </section>
+
+    <section class="grid cols-4">
+      <div class="card kpi"><span class="label">员工总数</span><span class="value">268</span><span class="trend up">近7天新增 12</span></div>
+      <div class="card kpi"><span class="label">已启用分身</span><span class="value">184</span><span class="trend up">覆盖率 68.7%</span></div>
+      <div class="card kpi"><span class="label">模板数</span><span class="value">23</span><span class="trend up">研发/运维/项目均覆盖</span></div>
+      <div class="card kpi"><span class="label">待审批授权</span><span class="value">9</span><span class="trend warn">高风险工具授权待处理</span></div>
+    </section>
+
+    <section class="panel-split" style="margin-top:18px;">
+      <div>
+        <div class="card">
+          <div class="toolbar">
+            <input class="search" placeholder="搜索员工姓名 / 工号 / 部门" />
+            <select><option>全部部门</option></select>
+            <select><option>全部状态</option></select>
+            <button class="btn">筛选</button>
+          </div>
+          <table class="table">
+            <thead><tr><th>姓名</th><th>部门/岗位</th><th>分身状态</th><th>最近活跃</th><th>操作</th></tr></thead>
+            <tbody>
+              <tr><td><a href="enhanced-detail-分身详情.html">张晨</a></td><td>平台研发部 / 高级工程师</td><td><span class="badge green">已绑定</span></td><td>今天 10:32</td><td>查看 / 编辑 / 授权</td></tr>
+              <tr><td>李倩</td><td>项目管理办公室 / PM</td><td><span class="badge blue">运行中</span></td><td>今天 10:28</td><td>查看 / 模板导入</td></tr>
+              <tr><td>王涛</td><td>运维部 / 运维主管</td><td><span class="badge orange">待配置</span></td><td>昨天 18:10</td><td>创建分身</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card" style="margin-top:16px;">
+          <h3>授权矩阵</h3>
+          <table class="table">
+            <thead><tr><th>资源类型</th><th>资源名称</th><th>权限等级</th><th>审批要求</th><th>状态</th></tr></thead>
+            <tbody>
+              <tr><td>知识库</td><td>平台研发规范库</td><td>读</td><td>否</td><td><span class="badge green">已生效</span></td></tr>
+              <tr><td>技能</td><td>需求拆解技能</td><td>执行</td><td>否</td><td><span class="badge green">已生效</span></td></tr>
+              <tr><td>工具</td><td>生产发布脚本</td><td>执行</td><td>是</td><td><span class="badge orange">待审批</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="drawer-mock">
+        <h3>员工画像与分身详情</h3>
+        <div class="list">
+          <div class="list-item"><strong>员工基础信息</strong><small>张晨 ｜ 平台研发部 ｜ 高级工程师 ｜ 工号 E1024</small></div>
+          <div class="list-item"><strong>画像标签</strong><small>后端架构 / API设计 / 平台治理 / 自动化工程</small></div>
+          <div class="list-item"><strong>当前分身</strong><small>平台研发分身A ｜ 模型策略：Reasoning ｜ 风险等级：中</small></div>
+          <div class="list-item"><strong>授权范围</strong><small>研发知识库、需求拆解技能、测试环境部署工具</small></div>
+        </div>
+
+        <h3 style="margin-top:18px;">创建/编辑分身</h3>
+        <div class="form-grid">
+          <div class="field"><label>分身名称</label><input value="平台研发分身A" /></div>
+          <div class="field"><label>所属员工</label><select><option>张晨</option></select></div>
+          <div class="field"><label>分身类型</label><select><option>研发型</option></select></div>
+          <div class="field"><label>模型策略</label><select><option>高推理</option></select></div>
+          <div class="field"><label>工具权限等级</label><select><option>中</option></select></div>
+          <div class="field"><label>允许子Agent</label><select><option>是</option></select></div>
+          <div class="field" style="grid-column:1 / -1;"><label>角色描述</label><textarea>负责平台模块研发、接口设计、任务拆解建议、代码交付评审支持。</textarea></div>
+        </div>
+        <div class="callout" style="margin-top:14px;">提示：如果为该分身授予生产环境高风险工具权限，系统将自动触发二级审批。</div>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

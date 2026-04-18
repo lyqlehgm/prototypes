@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>员工与分身管理 - 页面原型</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-badge">01</div><div><h1>员工与分身管理</h1><small>账号、画像、授权、分身配置</small></div></div>
+    <div class="nav-section">页面导航</div>
+    <nav class="nav">
+      <a href="../index.html">返回总览</a>
+      <a class="active" href="#">员工与分身管理</a>
+      <a href="02-任务中心.html">任务中心</a>
+      <a href="03-知识库.html">知识库</a>
+    </nav>
+  </aside>
+  <main class="main">
+    <section class="page-header">
+      <div>
+        <h2>员工与数字分身管理台</h2>
+        <p>聚焦员工组织信息同步、分身创建、能力配置、知识授权、模型绑定和分身启停管理。</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn primary">新建分身</button>
+        <button class="btn">同步组织架构</button>
+      </div>
+    </section>
+
+    <section class="grid cols-4">
+      <div class="card kpi"><span class="label">员工总数</span><span class="value">1,286</span><span class="trend up">今日同步 +18</span></div>
+      <div class="card kpi"><span class="label">已启用分身</span><span class="value">932</span><span class="trend up">覆盖率 72.4%</span></div>
+      <div class="card kpi"><span class="label">P0能力模板</span><span class="value">14</span><span class="trend up">研发 / 运维 / 分析 / 文档</span></div>
+      <div class="card kpi"><span class="label">待审批授权</span><span class="value">26</span><span class="trend warn">含高权限工具授权</span></div>
+    </section>
+
+    <section class="grid cols-2" style="margin-top:18px;">
+      <div class="card">
+        <h3>员工列表</h3>
+        <table class="table">
+          <thead><tr><th>姓名</th><th>部门/岗位</th><th>分身状态</th><th>最近活跃</th></tr></thead>
+          <tbody>
+            <tr><td>张明</td><td>研发中心 / 后端负责人</td><td><span class="badge green">已绑定分身</span></td><td>10 分钟前</td></tr>
+            <tr><td>李倩</td><td>PMO / 项目经理</td><td><span class="badge blue">待配置</span></td><td>1 小时前</td></tr>
+            <tr><td>王涛</td><td>运维部 / SRE</td><td><span class="badge green">运行中</span></td><td>刚刚</td></tr>
+            <tr><td>周洁</td><td>市场部 / 内容经理</td><td><span class="badge orange">已停用</span></td><td>昨天</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h3>员工画像卡</h3>
+        <div class="list">
+          <div class="list-item"><strong>员工：张明</strong><small>部门：研发中心｜岗位：后端负责人｜技能标签：Java / 架构设计 / Code Review / 性能优化</small></div>
+          <div class="list-item"><strong>默认分身：后端架构分身-01</strong><small>模型：GPT-4.1 class｜可用知识域：研发规范、微服务手册、接口标准｜可用工具：Git / CI / API测试</small></div>
+          <div class="list-item"><strong>风险提示</strong><small>当前拥有生产只读权限；新增“发布审批”能力需二级管理员审批。</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid cols-2" style="margin-top:18px;">
+      <div class="card soft">
+        <h3>分身创建 / 编辑表单</h3>
+        <div class="form-grid">
+          <div class="field"><label>分身名称</label><input value="后端架构分身-01" /></div>
+          <div class="field"><label>所属员工</label><select><option>张明 / 研发中心</option></select></div>
+          <div class="field"><label>模型策略</label><select><option>高推理模型（复杂任务）</option></select></div>
+          <div class="field"><label>启用状态</label><select><option>已启用</option></select></div>
+          <div class="field"><label>擅长领域</label><input value="系统设计、代码实现、Review、排障" /></div>
+          <div class="field"><label>工具权限等级</label><select><option>标准研发权限</option></select></div>
+          <div class="field" style="grid-column:1 / -1;"><label>角色描述</label><textarea>负责将项目需求拆解为开发任务，优先查询记忆和研发知识库，再决定是否调用子Agent协同完成。</textarea></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>授权矩阵</h3>
+        <table class="table">
+          <thead><tr><th>资源类型</th><th>资源名称</th><th>权限</th><th>审批要求</th></tr></thead>
+          <tbody>
+            <tr><td>知识库</td><td>研发规范中心</td><td>读 / 引用</td><td>无需审批</td></tr>
+            <tr><td>技能</td><td>代码生成技能</td><td>执行</td><td>无需审批</td></tr>
+            <tr><td>工具</td><td>测试环境部署</td><td>执行</td><td>项目内审批</td></tr>
+            <tr><td>工具</td><td>生产环境发布</td><td>申请中</td><td><span class="badge red">高风险</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:18px;">
+      <h3>分身模板库</h3>
+      <div class="grid cols-3">
+        <div class="list-item"><strong>项目经理分身模板</strong><small>任务拆分、进度追踪、周报生成、风险识别</small></div>
+        <div class="list-item"><strong>研发工程师分身模板</strong><small>编码、Review、测试、文档输出</small></div>
+        <div class="list-item"><strong>运维分身模板</strong><small>监控告警处理、日志分析、变更记录、故障复盘</small></div>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

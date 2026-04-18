@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>交付物审批 - 页面原型</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-badge">06</div><div><h1>交付物审批</h1><small>评审、决策、驳回、归档</small></div></div>
+    <div class="nav-section">页面导航</div>
+    <nav class="nav">
+      <a href="../index.html">返回总览</a>
+      <a href="05-分身协作.html">分身协作</a>
+      <a class="active" href="#">交付物审批</a>
+      <a href="03-知识库.html">知识库</a>
+    </nav>
+  </aside>
+  <main class="main">
+    <section class="page-header">
+      <div>
+        <h2>交付物审批中心</h2>
+        <p>负责分身产出物的提交审批、评审分发、意见汇总、最终通过/驳回以及自动归档知识库。</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn primary">新建审批流</button>
+        <button class="btn">查看规则</button>
+      </div>
+    </section>
+
+    <section class="grid cols-4">
+      <div class="card kpi"><span class="label">待审批</span><span class="value">31</span><span class="trend warn">高优先级 9 个</span></div>
+      <div class="card kpi"><span class="label">审批通过率</span><span class="value">84%</span><span class="trend up">环比 +6%</span></div>
+      <div class="card kpi"><span class="label">平均审批耗时</span><span class="value">2.6h</span><span class="trend up">自动分发优化</span></div>
+      <div class="card kpi"><span class="label">返工率</span><span class="value">11%</span><span class="trend warn">多见于设计方案类</span></div>
+    </section>
+
+    <section class="grid cols-2" style="margin-top:18px;">
+      <div class="card">
+        <h3>审批队列</h3>
+        <table class="table">
+          <thead><tr><th>交付物</th><th>提交分身</th><th>审批状态</th><th>下一步</th></tr></thead>
+          <tbody>
+            <tr><td>审批流集成设计稿</td><td>流程分身C</td><td><span class="badge blue">评审中</span></td><td>等待架构分身意见</td></tr>
+            <tr><td>远程执行安全基线</td><td>安全分身</td><td><span class="badge orange">需修改</span></td><td>补充审计说明</td></tr>
+            <tr><td>项目周报 V5</td><td>文档分身</td><td><span class="badge green">已通过</span></td><td>自动归档知识库</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card soft">
+        <h3>审批详情</h3>
+        <div class="list">
+          <div class="list-item"><strong>交付物：审批流集成设计稿</strong><small>任务来源：T-203 ｜ 风险等级：中 ｜ 自动匹配评审分身 3 个</small></div>
+          <div class="list-item"><strong>当前意见</strong><small>架构分身：建议增加状态机异常回滚；安全分身：通过；产品分身：通过。</small></div>
+          <div class="list-item"><strong>系统建议</strong><small>基于评审意见，建议“通过但要求补充说明”，归档前自动附加修订记录。</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid cols-2" style="margin-top:18px;">
+      <div class="card">
+        <h3>评审分发规则</h3>
+        <table class="table">
+          <thead><tr><th>任务类型</th><th>评审分身池</th><th>策略</th></tr></thead>
+          <tbody>
+            <tr><td>代码交付</td><td>架构 / 测试 / 安全分身</td><td>至少 2 票通过</td></tr>
+            <tr><td>设计方案</td><td>产品 / 架构 / PM分身</td><td>强制全评审</td></tr>
+            <tr><td>运维变更</td><td>安全 / 运维 / 审计分身</td><td>高风险双确认</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card">
+        <h3>审批流状态机</h3>
+        <div class="timeline">
+          <div class="timeline-item"><strong>已提交</strong><small>分身完成任务后自动提交交付物和元数据。</small></div>
+          <div class="timeline-item"><strong>评审分发</strong><small>系统按任务类型匹配评审分身并发出通知。</small></div>
+          <div class="timeline-item"><strong>意见汇总</strong><small>通过 / 需修改 / 驳回意见聚合为决策建议。</small></div>
+          <div class="timeline-item"><strong>最终决策</strong><small>通过则归档，驳回则返工并重开任务。</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:18px;">
+      <h3>审批统计看板</h3>
+      <div class="grid cols-3">
+        <div class="list-item"><strong>按模块通过率</strong><small>任务中心 92%｜知识库 88%｜远程工具 74%</small></div>
+        <div class="list-item"><strong>平均评审轮次</strong><small>1.7 轮，设计方案类通常需要更多迭代</small></div>
+        <div class="list-item"><strong>知识沉淀转化率</strong><small>通过交付物中 89% 已自动生成知识草稿</small></div>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

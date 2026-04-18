@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>增强版 - 审批详情</title>
+  <link rel="stylesheet" href="../assets/enhanced.css" />
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-badge">A</div><div><h1>审批详情</h1><small>二级页面</small></div></div>
+    <div class="nav-section">导航</div>
+    <nav class="nav">
+      <a href="enhanced-06-交付物审批.html">返回交付物审批</a>
+      <a class="active" href="#">审批详情</a>
+      <a href="enhanced-detail-任务详情.html">任务详情</a>
+    </nav>
+  </aside>
+  <main class="main">
+    <section class="page-header">
+      <div>
+        <h2>APR-20260418-001 · 一期PRD终稿审批详情</h2>
+        <p>展示审批单全链路：提交信息、分发规则、评审意见、系统建议、最终决策和知识归档结果。</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn primary">最终通过</button>
+        <button class="btn">退回修改</button>
+        <button class="btn danger">驳回</button>
+      </div>
+    </section>
+
+    <section class="grid cols-4">
+      <div class="card kpi"><span class="label">当前状态</span><span class="value">评审中</span><span class="trend up">已收到 2/2 意见</span></div>
+      <div class="card kpi"><span class="label">决策规则</span><span class="value">多数通过</span><span class="trend up">文档类默认规则</span></div>
+      <div class="card kpi"><span class="label">风险等级</span><span class="value">中</span><span class="trend up">无需人工双签</span></div>
+      <div class="card kpi"><span class="label">归档动作</span><span class="value">待触发</span><span class="trend warn">最终通过后执行</span></div>
+    </section>
+
+    <section class="panel-split" style="margin-top:18px;">
+      <div>
+        <div class="card">
+          <h3>提交信息</h3>
+          <table class="table">
+            <tbody>
+              <tr><td>交付物</td><td>企业AI自动化平台一期PRD终稿</td></tr>
+              <tr><td>来源任务</td><td>完成任务中心与审批流设计</td></tr>
+              <tr><td>提交分身</td><td>项目经理分身</td></tr>
+              <tr><td>提交时间</td><td>2026-04-18 11:01</td></tr>
+              <tr><td>附件</td><td>PRD终稿 / 接口清单 / 数据字典</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card" style="margin-top:16px;">
+          <h3>审批链路</h3>
+          <div class="status-flow">
+            <span class="status-node">提交审批</span>
+            <span class="status-node">自动分发</span>
+            <span class="status-node">评审中</span>
+            <span class="status-node">最终决策</span>
+            <span class="status-node">知识归档</span>
+          </div>
+          <div class="timeline" style="margin-top:16px;">
+            <div class="timeline-item"><strong>11:01</strong><small>提交审批单。</small></div>
+            <div class="timeline-item"><strong>11:02</strong><small>系统自动匹配评审分身 A、B。</small></div>
+            <div class="timeline-item"><strong>11:05</strong><small>评审分身 A 提交通过意见。</small></div>
+            <div class="timeline-item"><strong>11:07</strong><small>评审分身 B 提交通过意见。</small></div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="drawer-mock">
+          <h3>评审意见</h3>
+          <div class="list">
+            <div class="list-item"><strong>评审分身A</strong><small>结论：通过 ｜ 建议补充字段长度、唯一约束、索引说明。</small></div>
+            <div class="list-item"><strong>评审分身B</strong><small>结论：通过 ｜ 建议强化 trace_id、幂等策略和审计字段。</small></div>
+            <div class="list-item"><strong>系统汇总</strong><small>多数通过，可直接进入最终通过，并在通过后自动触发知识归档。</small></div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px;">
+          <h3>最终决策区</h3>
+          <div class="form-grid">
+            <div class="field"><label>决策结果</label><select><option>通过</option></select></div>
+            <div class="field"><label>是否归档知识库</label><select><option>是</option></select></div>
+            <div class="field" style="grid-column:1 / -1;"><label>决策备注</label><textarea>允许通过，后续在数据库交付包中补充初始化数据与枚举字典说明。</textarea></div>
+          </div>
+          <div class="callout" style="margin-top:14px;">通过后动作：交付物状态变为“已通过” → 任务状态更新 → 自动生成知识草稿 → 通知相关角色。</div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

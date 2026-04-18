@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>技能管理 - 页面原型</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-badge">04</div><div><h1>技能管理</h1><small>注册、授权、执行、编排</small></div></div>
+    <div class="nav-section">页面导航</div>
+    <nav class="nav">
+      <a href="../index.html">返回总览</a>
+      <a href="03-知识库.html">知识库</a>
+      <a class="active" href="#">技能管理</a>
+      <a href="07-远程工具驱动.html">远程工具驱动</a>
+    </nav>
+  </aside>
+  <main class="main">
+    <section class="page-header">
+      <div>
+        <h2>技能中心</h2>
+        <p>统一管理分身可用的 AI 技能，包括技能商店、技能定义、模型绑定、工具绑定、版本管理和技能编排。</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn primary">创建技能</button>
+        <button class="btn">导入技能模板</button>
+      </div>
+    </section>
+
+    <section class="grid cols-4">
+      <div class="card kpi"><span class="label">技能总数</span><span class="value">86</span><span class="trend up">本月新增 12</span></div>
+      <div class="card kpi"><span class="label">高频技能</span><span class="value">代码生成</span><span class="trend up">调用 5,203 次</span></div>
+      <div class="card kpi"><span class="label">组合技能流</span><span class="value">19</span><span class="trend up">覆盖 P0 场景</span></div>
+      <div class="card kpi"><span class="label">失败率</span><span class="value">2.8%</span><span class="trend warn">集中在远程调用</span></div>
+    </section>
+
+    <section class="grid cols-2" style="margin-top:18px;">
+      <div class="card">
+        <h3>技能商店</h3>
+        <div class="grid cols-2">
+          <div class="list-item"><strong>编码技能</strong><small>代码生成、重构、Review、单测补齐</small></div>
+          <div class="list-item"><strong>文档技能</strong><small>方案撰写、纪要生成、总结提炼</small></div>
+          <div class="list-item"><strong>分析技能</strong><small>日志分析、需求分析、根因定位</small></div>
+          <div class="list-item"><strong>设计技能</strong><small>流程设计、页面原型、交互结构</small></div>
+        </div>
+      </div>
+      <div class="card soft">
+        <h3>技能注册表单</h3>
+        <div class="form-grid">
+          <div class="field"><label>技能名称</label><input value="审批流设计技能" /></div>
+          <div class="field"><label>技能分类</label><select><option>流程设计</option></select></div>
+          <div class="field"><label>默认模型</label><select><option>推理模型-Pro</option></select></div>
+          <div class="field"><label>版本</label><input value="v1.2.0" /></div>
+          <div class="field" style="grid-column:1 / -1;"><label>适用范围</label><textarea>适用于任务审批流设计、评审机制配置、流程状态机定义与审批意见汇总。</textarea></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid cols-2" style="margin-top:18px;">
+      <div class="card">
+        <h3>技能绑定关系</h3>
+        <table class="table">
+          <thead><tr><th>技能</th><th>模型</th><th>工具/API</th><th>授权范围</th></tr></thead>
+          <tbody>
+            <tr><td>代码生成技能</td><td>Code Model X</td><td>Git / CI / 测试API</td><td>研发分身</td></tr>
+            <tr><td>文档编写技能</td><td>Writer Model</td><td>文档中心 / 知识检索API</td><td>全员分身</td></tr>
+            <tr><td>告警分析技能</td><td>Reasoning Model</td><td>日志API / 监控平台</td><td>运维分身</td></tr>
+            <tr><td>审批流设计技能</td><td>Reasoning Model</td><td>流程引擎 / 知识图谱</td><td>流程分身</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card">
+        <h3>调用统计</h3>
+        <div class="list">
+          <div class="list-item"><strong>代码生成技能</strong><small>总调用 5,203｜成功率 97.4%｜平均耗时 18s</small></div>
+          <div class="list-item"><strong>文档编写技能</strong><small>总调用 3,148｜成功率 99.1%｜平均耗时 9s</small></div>
+          <div class="list-item"><strong>告警分析技能</strong><small>总调用 812｜成功率 92.6%｜平均耗时 26s</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:18px;">
+      <h3>技能编排流程</h3>
+      <div class="timeline">
+        <div class="timeline-item"><strong>Step 1：知识检索技能</strong><small>先从知识库调取企业规范和历史案例。</small></div>
+        <div class="timeline-item"><strong>Step 2：任务分析技能</strong><small>解析输入任务，形成子目标和资源需求。</small></div>
+        <div class="timeline-item"><strong>Step 3：执行技能</strong><small>按任务类型调用编码、文档、分析或运维技能。</small></div>
+        <div class="timeline-item"><strong>Step 4：评审与归档技能</strong><small>对产出物进行自检、提交流程审批并生成知识沉淀草稿。</small></div>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

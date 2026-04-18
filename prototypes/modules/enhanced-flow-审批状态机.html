@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>增强版 - 审批状态机</title><link rel="stylesheet" href="../assets/enhanced.css" /></head>
+<body>
+<div class="layout"><aside class="sidebar"><div class="brand"><div class="brand-badge">F2</div><div><h1>审批状态机</h1><small>状态流页面</small></div></div><nav class="nav"><a href="enhanced-06-交付物审批.html">返回交付物审批</a><a class="active" href="#">审批状态机</a></nav></aside><main class="main">
+<section class="page-header"><div><h2>审批状态机页面</h2><p>定义审批单从提交到最终决策、归档和通知的状态切换规则。</p></div></section>
+<section class="card"><div class="status-flow"><span class="status-node">草稿</span><span class="status-node">已提交</span><span class="status-node">已分发</span><span class="status-node">评审中</span><span class="status-node">需修改</span><span class="status-node">已通过</span><span class="status-node">已驳回</span></div><div class="timeline" style="margin-top:18px;"><div class="timeline-item"><strong>草稿 → 已提交</strong><small>必填字段完整，来源任务有效。</small></div><div class="timeline-item"><strong>已提交 → 已分发</strong><small>系统根据规则分配评审分身。</small></div><div class="timeline-item"><strong>已分发 → 评审中</strong><small>至少一位评审开始处理。</small></div><div class="timeline-item"><strong>评审中 → 需修改</strong><small>评审意见要求补充或修订。</small></div><div class="timeline-item"><strong>评审中 → 已通过</strong><small>满足规则，如多数通过/双确认通过。</small></div><div class="timeline-item"><strong>评审中 → 已驳回</strong><small>高风险否决或规则不满足。</small></div></div></section>
+</main></div>
+</body></html>

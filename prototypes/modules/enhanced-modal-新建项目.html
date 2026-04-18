@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>增强版 - 新建项目弹窗</title><link rel="stylesheet" href="../assets/enhanced.css" /></head>
+<body>
+<div class="main" style="max-width:980px;margin:0 auto;padding-top:40px;">
+  <section class="page-header"><div><h2>弹窗 Mock · 新建项目</h2><p>用于展示项目创建时的主字段、模板选择和 AI 拆解入口。</p></div><div class="header-actions"><a class="btn" href="enhanced-02-任务中心.html">返回模块页</a></div></section>
+  <div class="card" style="max-width:860px;margin:0 auto;">
+    <h3>创建项目</h3>
+    <div class="form-grid">
+      <div class="field"><label>项目名称 *</label><input value="企业AI自动化平台二期" /></div>
+      <div class="field"><label>项目编码</label><input value="AIP-PHASE2" /></div>
+      <div class="field"><label>负责人 *</label><select><option>李倩</option></select></div>
+      <div class="field"><label>优先级 *</label><select><option>高</option></select></div>
+      <div class="field"><label>项目模板</label><select><option>企业平台建设模板</option></select></div>
+      <div class="field"><label>是否自动拆解任务</label><select><option>是</option></select></div>
+      <div class="field" style="grid-column:1 / -1;"><label>项目描述 *</label><textarea>围绕一期成果继续建设运营中心、交互完善和生产级落地能力。</textarea></div>
+    </div>
+    <div class="callout" style="margin-top:14px;">规则：若选择“自动拆解任务=是”，项目创建成功后将立即调用任务拆解技能生成初始任务包。</div>
+    <div class="header-actions" style="margin-top:16px;"><button class="btn primary">创建并拆解任务</button><button class="btn">仅创建项目</button><button class="btn danger">取消</button></div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>增强版 - 任务中心</title>
+  <link rel="stylesheet" href="../assets/enhanced.css" />
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-badge">02</div><div><h1>任务中心</h1><small>增强版页面</small></div></div>
+    <div class="nav-section">导航</div>
+    <nav class="nav">
+      <a href="../enhanced-index.html">返回增强总览</a>
+      <a href="enhanced-01-员工与分身管理.html">员工与分身</a>
+      <a class="active" href="#">任务中心</a>
+      <a href="enhanced-06-交付物审批.html">交付物审批</a>
+    </nav>
+  </aside>
+  <main class="main">
+    <section class="page-header">
+      <div>
+        <h2>项目与任务执行中心</h2>
+        <p>突出项目创建、AI拆解、任务分发、状态看板、依赖关系、执行日志和交付前流转。</p>
+      </div>
+      <div class="header-actions">
+        <a class="btn primary" href="enhanced-modal-新建项目.html">+ 创建项目</a>
+        <a class="btn" href="enhanced-flow-任务状态流.html">AI拆解任务 / 状态流</a>
+      </div>
+    </section>
+
+    <section class="grid cols-4">
+      <div class="card kpi"><span class="label">进行中项目</span><span class="value">12</span><span class="trend up">本周新开 3 个</span></div>
+      <div class="card kpi"><span class="label">任务总数</span><span class="value">186</span><span class="trend up">今日新增 21</span></div>
+      <div class="card kpi"><span class="label">阻塞任务</span><span class="value">7</span><span class="trend warn">需重点跟进</span></div>
+      <div class="card kpi"><span class="label">完成率</span><span class="value">78%</span><span class="trend up">较上周 +11%</span></div>
+    </section>
+
+    <section class="grid cols-2" style="margin-top:18px;">
+      <div class="card">
+        <h3>项目概览</h3>
+        <div class="list">
+          <div class="list-item"><strong><a href="enhanced-detail-任务详情.html">企业AI自动化平台一期</a></strong><small>负责人：李倩 ｜ 周期：4/18 - 7/18 ｜ 进度：42%</small></div>
+          <div class="list-item"><strong>阶段目标</strong><small>完成组织分身、任务中心、审批流和知识沉淀四条主链路。</small></div>
+          <div class="list-item"><strong>关联分身池</strong><small>项目经理分身 / 平台研发分身 / 运维分身 / 评审分身</small></div>
+        </div>
+      </div>
+      <div class="card soft">
+        <h3>AI任务拆解结果</h3>
+        <div class="list">
+          <div class="list-item"><strong>任务1：完成员工与分身管理模块</strong><small>建议分身：平台研发分身A ｜ 优先级：高 ｜ 依赖：无</small></div>
+          <div class="list-item"><strong>任务2：完成任务中心模块</strong><small>建议分身：平台研发分身B ｜ 优先级：高 ｜ 依赖：任务1</small></div>
+          <div class="list-item"><strong>任务3：设计审批主流程</strong><small>建议分身：项目经理分身 ｜ 风险：需人工确认审批规则</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:18px;">
+      <div class="toolbar">
+        <input class="search" placeholder="搜索任务标题 / 项目 / 分身" />
+        <select><option>全部优先级</option></select>
+        <select><option>全部分身</option></select>
+        <button class="btn">筛选</button>
+      </div>
+      <div class="tabs">
+        <span class="tab">待处理 18</span>
+        <span class="tab">进行中 44</span>
+        <span class="tab">已完成 117</span>
+        <span class="tab">阻塞 7</span>
+      </div>
+      <table class="table">
+        <thead><tr><th>任务</th><th>优先级</th><th>执行分身</th><th>依赖</th><th>截止时间</th><th>状态</th></tr></thead>
+        <tbody>
+          <tr><td><a href="enhanced-detail-任务详情.html">完成任务中心看板</a></td><td><span class="badge red">高</span></td><td>平台研发分身B</td><td>员工与分身模块完成</td><td>04-23 18:00</td><td><span class="badge blue">进行中</span></td></tr>
+          <tr><td>设计审批状态机</td><td><span class="badge orange">中</span></td><td>项目经理分身</td><td>无</td><td>04-22 12:00</td><td><span class="badge gray">待处理</span></td></tr>
+          <tr><td>接入测试环境部署工具</td><td><span class="badge red">高</span></td><td>运维分身</td><td>安全审批</td><td>04-24 20:00</td><td><span class="badge orange">阻塞</span></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="panel-split" style="margin-top:18px;">
+      <div class="drawer-mock">
+        <h3>任务详情抽屉</h3>
+        <div class="list">
+          <div class="list-item"><strong>任务标题</strong><small>完成任务中心看板</small></div>
+          <div class="list-item"><strong>执行策略</strong><small>先输出任务结构与状态流，再补执行日志、交互抽屉与审批入口。</small></div>
+          <div class="list-item"><strong>已注入知识</strong><small>《项目任务状态规范》 / 《审批流设计规范》</small></div>
+          <div class="list-item"><strong>已调用技能</strong><small>任务拆解技能 / 页面原型生成技能</small></div>
+          <div class="list-item"><strong>执行日志</strong><small>10:10 创建页面框架；10:22 补全看板；10:30 增加详情抽屉。</small></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>任务状态流转</h3>
+        <div class="status-flow">
+          <span class="status-node">待处理</span>
+          <span class="status-node">进行中</span>
+          <span class="status-node">已完成</span>
+          <span class="status-node">待审批</span>
+          <span class="status-node">知识归档</span>
+        </div>
+        <h3 style="margin-top:18px;">操作区</h3>
+        <div class="header-actions">
+          <button class="btn primary">更新状态</button>
+          <button class="btn">转派分身</button>
+          <button class="btn">催办任务</button>
+          <button class="btn danger">标记阻塞</button>
+        </div>
+        <div class="callout" style="margin-top:14px;">规则提示：若依赖任务未完成，系统不允许将当前任务从“待处理”切换到“进行中”。</div>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

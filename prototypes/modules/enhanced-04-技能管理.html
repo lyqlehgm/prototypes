@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>增强版 - 技能管理</title>
+  <link rel="stylesheet" href="../assets/enhanced.css" />
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-badge">04</div><div><h1>技能管理</h1><small>增强版页面</small></div></div>
+    <div class="nav-section">导航</div>
+    <nav class="nav">
+      <a href="../enhanced-index.html">返回增强总览</a>
+      <a href="enhanced-03-知识库.html">知识库</a>
+      <a class="active" href="#">技能管理</a>
+      <a href="enhanced-07-远程工具驱动.html">远程工具驱动</a>
+    </nav>
+  </aside>
+  <main class="main">
+    <section class="page-header"><div><h2>技能注册与运营中心</h2><p>统一管理技能生命周期，覆盖注册、版本、绑定模型、绑定工具、授权范围与调用统计。</p></div><div class="header-actions"><a class="btn primary" href="enhanced-07-远程工具驱动.html">创建技能 / 关联工具</a><a class="btn" href="../demo-flow.html">查看演示导航</a></div></section>
+    <section class="grid cols-4"><div class="card kpi"><span class="label">技能总数</span><span class="value">86</span><span class="trend up">本周新增 7</span></div><div class="card kpi"><span class="label">启用中</span><span class="value">59</span><span class="trend up">覆盖主业务场景</span></div><div class="card kpi"><span class="label">平均成功率</span><span class="value">94.8%</span><span class="trend up">灰度技能 6 个</span></div><div class="card kpi"><span class="label">今日调用量</span><span class="value">4,920</span><span class="trend up">任务拆解类最高</span></div></section>
+    <section class="panel-split" style="margin-top:18px;">
+      <div>
+        <div class="card"><div class="toolbar"><input class="search" placeholder="搜索技能名称 / 分类 / 场景" /><select><option>全部分类</option></select><select><option>全部状态</option></select><button class="btn">筛选</button></div><table class="table"><thead><tr><th>技能名称</th><th>分类</th><th>版本</th><th>成功率</th><th>状态</th></tr></thead><tbody><tr><td><a href="enhanced-07-远程工具驱动.html">任务拆解技能</a></td><td>流程</td><td>v1.8.0</td><td>96.2%</td><td><span class="badge green">启用</span></td></tr><tr><td><a href="enhanced-07-远程工具驱动.html">页面原型生成技能</a></td><td>设计</td><td>v1.2.1</td><td>91.4%</td><td><span class="badge blue">灰度</span></td></tr><tr><td><a href="enhanced-07-远程工具驱动.html">审批意见汇总技能</a></td><td>分析</td><td>v1.0.3</td><td>95.0%</td><td><span class="badge green">启用</span></td></tr></tbody></table></div>
+        <div class="card" style="margin-top:16px;"><h3>调用统计</h3><div class="list"><div class="list-item"><strong>热门分身</strong><small>项目经理分身 / 平台研发分身 / 审批分身</small></div><div class="list-item"><strong>失败原因分布</strong><small>参数缺失、模型超时、工具返回异常</small></div><div class="list-item"><strong>平均耗时</strong><small>1.8s（纯文本技能） / 8.2s（复杂编排技能）</small></div></div></div>
+      </div>
+      <div>
+        <div class="drawer-mock"><h3>技能注册表单</h3><div class="form-grid"><div class="field"><label>技能名称</label><input value="审批意见汇总技能" /></div><div class="field"><label>分类</label><select><option>分析</option></select></div><div class="field"><label>绑定模型</label><select><option>Reasoning Model Pro</option></select></div><div class="field"><label>状态</label><select><option>启用</option></select></div><div class="field" style="grid-column:1 / -1;"><label>描述</label><textarea>用于汇总多评审分身意见，输出系统建议结论与关键风险项。</textarea></div><div class="field" style="grid-column:1 / -1;"><label>输入 Schema</label><textarea>{ reviewerOpinions: [], decisionRule: "majority" }</textarea></div></div><div class="callout" style="margin-top:14px;">发布前校验：必须至少绑定 1 个模型；若依赖工具执行，需至少绑定 1 个可用工具。</div><div class="header-actions" style="margin-top:14px;"><a class="btn primary" href="enhanced-07-远程工具驱动.html">保存草稿</a><a class="btn" href="../demo-flow.html">发布版本 / 返回导航</a></div></div>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>通知与报告 - 页面原型</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-badge">09</div><div><h1>通知与报告</h1><small>推送、订阅、看板、报表</small></div></div>
+    <div class="nav-section">页面导航</div>
+    <nav class="nav">
+      <a href="../index.html">返回总览</a>
+      <a href="08-驱动与触发.html">驱动与触发</a>
+      <a class="active" href="#">通知与报告</a>
+      <a href="11-系统管理.html">系统管理</a>
+    </nav>
+  </aside>
+  <main class="main">
+    <section class="page-header">
+      <div>
+        <h2>通知与报告中心</h2>
+        <p>承接任务状态变更通知、审批消息、自动报告生成、可视化统计看板与报表配置。</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn primary">新建报告模板</button>
+        <button class="btn">通知订阅设置</button>
+      </div>
+    </section>
+
+    <section class="grid cols-4">
+      <div class="card kpi"><span class="label">今日通知</span><span class="value">3,112</span><span class="trend up">送达率 98.7%</span></div>
+      <div class="card kpi"><span class="label">自动报告</span><span class="value">124</span><span class="trend up">周报/月报/专项报告</span></div>
+      <div class="card kpi"><span class="label">关注人订阅</span><span class="value">486</span><span class="trend up">按项目、模块订阅</span></div>
+      <div class="card kpi"><span class="label">待阅读关键报告</span><span class="value">18</span><span class="trend warn">需领导确认</span></div>
+    </section>
+
+    <section class="grid cols-2" style="margin-top:18px;">
+      <div class="card">
+        <h3>通知流</h3>
+        <div class="list">
+          <div class="list-item"><strong>任务 T-203 已完成</strong><small>通知对象：项目经理、审批分身池 ｜ 渠道：飞书</small></div>
+          <div class="list-item"><strong>交付物审批通过</strong><small>通知对象：提交分身所属员工 ｜ 渠道：飞书 + 邮件</small></div>
+          <div class="list-item"><strong>监控告警升级</strong><small>通知对象：运维负责人 ｜ 渠道：电话短信 + IM</small></div>
+        </div>
+      </div>
+      <div class="card soft">
+        <h3>报告模板配置</h3>
+        <div class="form-grid">
+          <div class="field"><label>模板名称</label><input value="项目周报模板 V3" /></div>
+          <div class="field"><label>适用范围</label><select><option>项目经理分身</option></select></div>
+          <div class="field"><label>生成周期</label><select><option>每周</option></select></div>
+          <div class="field"><label>审批要求</label><select><option>生成后需审批</option></select></div>
+          <div class="field" style="grid-column:1 / -1;"><label>模板结构</label><textarea>本周进展 / 风险事项 / 下周计划 / 需要支持 / 指标概览</textarea></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid cols-2" style="margin-top:18px;">
+      <div class="card">
+        <h3>统计看板</h3>
+        <table class="table">
+          <thead><tr><th>指标</th><th>当前值</th><th>趋势</th></tr></thead>
+          <tbody>
+            <tr><td>任务自动化执行率</td><td>61%</td><td>↑</td></tr>
+            <tr><td>审批通过率</td><td>84%</td><td>↑</td></tr>
+            <tr><td>知识沉淀转化率</td><td>89%</td><td>↑</td></tr>
+            <tr><td>平均响应时长</td><td>4.2 分钟</td><td>↓</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card">
+        <h3>报告列表</h3>
+        <div class="list">
+          <div class="list-item"><strong>《企业AI自动化平台一期周报》</strong><small>状态：待审批 ｜ 生成时间：今天 09:05</small></div>
+          <div class="list-item"><strong>《运维异常事件月度总结》</strong><small>状态：已发送 ｜ 发送对象：运维部管理层</small></div>
+          <div class="list-item"><strong>《审批效能分析报表》</strong><small>状态：待阅读 ｜ 对象：平台主管</small></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

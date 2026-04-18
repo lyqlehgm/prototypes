@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>知识库 - 页面原型</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-badge">03</div><div><h1>知识库</h1><small>采集、审核、检索、注入</small></div></div>
+    <div class="nav-section">页面导航</div>
+    <nav class="nav">
+      <a href="../index.html">返回总览</a>
+      <a href="02-任务中心.html">任务中心</a>
+      <a class="active" href="#">知识库</a>
+      <a href="04-技能管理.html">技能管理</a>
+    </nav>
+  </aside>
+  <main class="main">
+    <section class="page-header">
+      <div>
+        <h2>企业知识运营中心</h2>
+        <p>支撑文档上传、成果归档、AI提炼、审核发布、语义检索与上下文自动注入，是分身执行前的关键知识底座。</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn primary">上传文档</button>
+        <button class="btn">新建知识条目</button>
+      </div>
+    </section>
+
+    <section class="grid cols-4">
+      <div class="card kpi"><span class="label">知识总量</span><span class="value">12,480</span><span class="trend up">本月新增 1,203</span></div>
+      <div class="card kpi"><span class="label">待审核条目</span><span class="value">49</span><span class="trend warn">含任务自动归档成果</span></div>
+      <div class="card kpi"><span class="label">检索命中率</span><span class="value">88%</span><span class="trend up">上下文注入优化中</span></div>
+      <div class="card kpi"><span class="label">高频知识域</span><span class="value">研发规范</span><span class="trend up">占调用 37%</span></div>
+    </section>
+
+    <section class="grid cols-2" style="margin-top:18px;">
+      <div class="card">
+        <h3>知识采集面板</h3>
+        <div class="form-grid">
+          <div class="field"><label>导入方式</label><select><option>文档上传</option><option>网页抓取</option><option>任务成果归档</option></select></div>
+          <div class="field"><label>知识分类</label><select><option>研发规范</option></select></div>
+          <div class="field"><label>来源项目</label><input value="企业AI自动化平台一期" /></div>
+          <div class="field"><label>审核策略</label><select><option>需管理员审核</option></select></div>
+          <div class="field" style="grid-column:1 / -1;"><label>摘要</label><textarea>自动提取项目成果中的设计决策、经验教训和复用模板，形成组织级知识资产。</textarea></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>知识审核队列</h3>
+        <div class="list">
+          <div class="list-item"><strong>《审批流集成设计说明》</strong><small>来源：任务 T-203 ｜ 状态：待审核 ｜ 提炼标签：流程设计 / 接口规范</small></div>
+          <div class="list-item"><strong>《监控告警自动处置复盘》</strong><small>来源：运维事件 EVT-881 ｜ 状态：需补充修订</small></div>
+          <div class="list-item"><strong>《项目周报模板 V3》</strong><small>来源：周期任务 ｜ 状态：已通过审核</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid cols-2" style="margin-top:18px;">
+      <div class="card soft">
+        <h3>检索体验原型</h3>
+        <div class="field"><label>搜索问题</label><input value="如何设计数字分身交付物审批流程？" /></div>
+        <div class="list" style="margin-top:14px;">
+          <div class="list-item"><strong>命中结果 1：交付物审批规范</strong><small>相似度 0.93 ｜ 章节：评审分发、最终决策、归档要求</small></div>
+          <div class="list-item"><strong>命中结果 2：项目一期审批实现方案</strong><small>相似度 0.89 ｜ 章节：审批引擎对接、分身评审模型</small></div>
+          <div class="list-item"><strong>命中结果 3：流程知识图谱关系链</strong><small>相似度 0.82 ｜ 关联对象：任务、评审人、知识归档</small></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>上下文注入结果</h3>
+        <div class="list">
+          <div class="list-item"><strong>注入给：流程分身C</strong><small>已将“审批角色规则、状态流转规范、归档标准”写入任务上下文。</small></div>
+          <div class="list-item"><strong>注入方式</strong><small>Top-K 检索 + 标签过滤 + 最近成功案例优先</small></div>
+          <div class="list-item"><strong>执行效果</strong><small>任务首次通过率从 71% 提升至 86%</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:18px;">
+      <h3>知识目录结构</h3>
+      <table class="table">
+        <thead><tr><th>一级目录</th><th>二级目录</th><th>条目数</th><th>调用热度</th></tr></thead>
+        <tbody>
+          <tr><td>企业标准</td><td>研发规范 / UI规范 / 安全规范</td><td>2,408</td><td>高</td></tr>
+          <tr><td>项目资产</td><td>需求 / 方案 / 复盘 / 模板</td><td>5,310</td><td>高</td></tr>
+          <tr><td>运维经验</td><td>告警处置 / 发布检查 / 故障复盘</td><td>1,126</td><td>中</td></tr>
+          <tr><td>通用方法</td><td>项目管理 / 会议纪要 / 周报模板</td><td>3,636</td><td>中</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</div>
+</body>
+</html>

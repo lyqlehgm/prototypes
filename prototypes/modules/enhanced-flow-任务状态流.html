@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>增强版 - 任务状态流</title><link rel="stylesheet" href="../assets/enhanced.css" /></head>
+<body>
+<div class="layout"><aside class="sidebar"><div class="brand"><div class="brand-badge">F1</div><div><h1>任务状态流</h1><small>状态流页面</small></div></div><nav class="nav"><a href="enhanced-02-任务中心.html">返回任务中心</a><a class="active" href="#">任务状态流</a></nav></aside><main class="main">
+<section class="page-header"><div><h2>任务状态机页面</h2><p>定义任务从创建到完成、审批、归档的状态节点与可触发动作。</p></div></section>
+<section class="card"><div class="status-flow"><span class="status-node">草稿</span><span class="status-node">待处理</span><span class="status-node">进行中</span><span class="status-node">阻塞</span><span class="status-node">已完成</span><span class="status-node">待审批</span><span class="status-node">已归档</span></div><div class="timeline" style="margin-top:18px;"><div class="timeline-item"><strong>草稿 → 待处理</strong><small>创建任务并补齐必填字段。</small></div><div class="timeline-item"><strong>待处理 → 进行中</strong><small>依赖已满足，已分配分身。</small></div><div class="timeline-item"><strong>进行中 → 阻塞</strong><small>外部依赖缺失或审批未通过。</small></div><div class="timeline-item"><strong>进行中 → 已完成</strong><small>交付物已产出。</small></div><div class="timeline-item"><strong>已完成 → 待审批</strong><small>任务要求交付审批。</small></div><div class="timeline-item"><strong>待审批 → 已归档</strong><small>审批通过并触发知识归档。</small></div></div></section>
+</main></div>
+</body></html>

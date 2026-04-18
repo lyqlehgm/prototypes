@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>分身协作 - 页面原型</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-badge">05</div><div><h1>分身协作</h1><small>会议、求助、交接、投票</small></div></div>
+    <div class="nav-section">页面导航</div>
+    <nav class="nav">
+      <a href="../index.html">返回总览</a>
+      <a href="02-任务中心.html">任务中心</a>
+      <a class="active" href="#">分身协作</a>
+      <a href="06-交付物审批.html">交付物审批</a>
+    </nav>
+  </aside>
+  <main class="main">
+    <section class="page-header">
+      <div>
+        <h2>多分身协作空间</h2>
+        <p>用于发起分身会议、问题求助、流程协同和关键决策投票，支撑复杂任务的多 Agent 分工合作。</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn primary">发起协作会议</button>
+        <button class="btn">发布求助</button>
+      </div>
+    </section>
+
+    <section class="grid cols-4">
+      <div class="card kpi"><span class="label">今日协作会话</span><span class="value">68</span><span class="trend up">自动发起 49 次</span></div>
+      <div class="card kpi"><span class="label">求助响应率</span><span class="value">94%</span><span class="trend up">平均响应 3.2 分钟</span></div>
+      <div class="card kpi"><span class="label">交接成功率</span><span class="value">91%</span><span class="trend up">信息缺失率下降</span></div>
+      <div class="card kpi"><span class="label">待决策议题</span><span class="value">7</span><span class="trend warn">含架构选型</span></div>
+    </section>
+
+    <section class="grid cols-2" style="margin-top:18px;">
+      <div class="card">
+        <h3>协作会议列表</h3>
+        <div class="list">
+          <div class="list-item"><strong>会议：审批流方案评审</strong><small>参与分身：流程分身 / 架构分身 / 产品分身 ｜ 状态：进行中</small></div>
+          <div class="list-item"><strong>会议：远程工具安全权限设计</strong><small>参与分身：安全分身 / 运维分身 / 管理员分身 ｜ 状态：已结束</small></div>
+          <div class="list-item"><strong>会议：周报自动生成模板优化</strong><small>参与分身：PM分身 / 文档分身 ｜ 状态：待开始</small></div>
+        </div>
+      </div>
+      <div class="card soft">
+        <h3>会议纪要面板</h3>
+        <div class="list">
+          <div class="list-item"><strong>结论 1</strong><small>交付物审批采用“任务类型 + 角色标签”匹配评审分身。</small></div>
+          <div class="list-item"><strong>结论 2</strong><small>高风险工具调用增加人工确认节点，不允许全自动绕过。</small></div>
+          <div class="list-item"><strong>行动项</strong><small>由流程分身在 18:00 前输出审批流状态机设计稿。</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid cols-2" style="margin-top:18px;">
+      <div class="card">
+        <h3>问题求助中心</h3>
+        <table class="table">
+          <thead><tr><th>问题</th><th>发起分身</th><th>响应分身</th><th>状态</th></tr></thead>
+          <tbody>
+            <tr><td>如何设计任务阻塞升级机制？</td><td>项目分身</td><td>流程分身</td><td><span class="badge green">已响应</span></td></tr>
+            <tr><td>生产发布审批链如何收敛？</td><td>运维分身</td><td>安全分身</td><td><span class="badge blue">处理中</span></td></tr>
+            <tr><td>报告模板生成效果偏差</td><td>文档分身</td><td>知识分身</td><td><span class="badge orange">待匹配</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card">
+        <h3>任务交接链路</h3>
+        <div class="timeline">
+          <div class="timeline-item"><strong>项目分身 → 架构分身</strong><small>交付：需求说明 + 技术边界 + 优先级要求</small></div>
+          <div class="timeline-item"><strong>架构分身 → 开发分身</strong><small>交付：方案设计 + API定义 + 风险说明</small></div>
+          <div class="timeline-item"><strong>开发分身 → 测试分身</strong><small>交付：代码产物 + 单测报告 + 部署说明</small></div>
+          <div class="timeline-item"><strong>测试分身 → 审批分身池</strong><small>交付：测试报告 + 风险评估 + 提交审批</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:18px;">
+      <h3>投票决策原型</h3>
+      <div class="grid cols-3">
+        <div class="list-item"><strong>议题</strong><small>审批引擎选型：Flowable vs Camunda</small></div>
+        <div class="list-item"><strong>投票结果</strong><small>Flowable：4 票 ｜ Camunda：2 票</small></div>
+        <div class="list-item"><strong>决策备注</strong><small>优先考虑实施成本与现有团队掌握程度，暂定 Flowable。</small></div>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

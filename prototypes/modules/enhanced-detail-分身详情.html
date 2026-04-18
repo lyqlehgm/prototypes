@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>增强版 - 分身详情</title>
+  <link rel="stylesheet" href="../assets/enhanced.css" />
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-badge">V</div><div><h1>分身详情</h1><small>二级页面</small></div></div>
+    <div class="nav-section">导航</div>
+    <nav class="nav">
+      <a href="enhanced-01-员工与分身管理.html">返回员工与分身管理</a>
+      <a class="active" href="#">分身详情</a>
+      <a href="enhanced-detail-任务详情.html">任务详情</a>
+    </nav>
+  </aside>
+  <main class="main">
+    <section class="page-header">
+      <div>
+        <h2>平台研发分身A · 详情页</h2>
+        <p>用于展示分身画像、职责、模型策略、技能权限、工具权限、知识范围和活跃记录。</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn primary">编辑分身</button>
+        <button class="btn">授权资源</button>
+        <button class="btn danger">停用分身</button>
+      </div>
+    </section>
+
+    <section class="grid cols-4">
+      <div class="card kpi"><span class="label">状态</span><span class="value">启用</span><span class="trend up">最近活跃 11:20</span></div>
+      <div class="card kpi"><span class="label">模型策略</span><span class="value">高推理</span><span class="trend up">复杂任务优先</span></div>
+      <div class="card kpi"><span class="label">已授权技能</span><span class="value">18</span><span class="trend up">任务/原型/评审</span></div>
+      <div class="card kpi"><span class="label">风险等级</span><span class="value">中</span><span class="trend warn">部分工具需审批</span></div>
+    </section>
+
+    <section class="panel-split" style="margin-top:18px;">
+      <div>
+        <div class="card">
+          <h3>分身画像</h3>
+          <table class="table">
+            <tbody>
+              <tr><td>所属员工</td><td>张晨</td></tr>
+              <tr><td>分身类型</td><td>研发型</td></tr>
+              <tr><td>擅长领域</td><td>接口设计 / 原型生成 / 数据建模 / 审批流</td></tr>
+              <tr><td>角色职责</td><td>负责平台模块研发设计与原型交付，支撑任务拆解后的具体实现工作。</td></tr>
+              <tr><td>允许子Agent</td><td>是</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card" style="margin-top:16px;">
+          <h3>技能与知识范围</h3>
+          <div class="list">
+            <div class="list-item"><strong>技能</strong><small>任务拆解技能 / 页面原型生成技能 / 审批意见汇总技能</small></div>
+            <div class="list-item"><strong>知识范围</strong><small>研发规范库 / 审批流规范库 / 项目一期知识域</small></div>
+            <div class="list-item"><strong>工具权限</strong><small>测试环境部署工具（已授权） / 生产发布脚本（待审批）</small></div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="drawer-mock">
+          <h3>活跃记录</h3>
+          <div class="timeline">
+            <div class="timeline-item"><strong>10:10</strong><small>参与“任务中心增强版页面”任务执行。</small></div>
+            <div class="timeline-item"><strong>10:42</strong><small>提交交付物《任务中心增强版页面》。</small></div>
+            <div class="timeline-item"><strong>11:05</strong><small>调用知识检索与原型生成技能。</small></div>
+            <div class="timeline-item"><strong>11:20</strong><small>继续补任务详情二级页。</small></div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px;">
+          <h3>授权矩阵摘要</h3>
+          <table class="table">
+            <thead><tr><th>资源</th><th>权限</th><th>状态</th></tr></thead>
+            <tbody>
+              <tr><td>研发知识库</td><td>读</td><td><span class="badge green">生效</span></td></tr>
+              <tr><td>页面原型生成技能</td><td>执行</td><td><span class="badge green">生效</span></td></tr>
+              <tr><td>生产发布脚本</td><td>执行</td><td><span class="badge orange">待审批</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

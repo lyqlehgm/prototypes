@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>远程工具驱动 - 页面原型</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-badge">07</div><div><h1>远程工具驱动</h1><small>服务器、脚本、API、执行日志</small></div></div>
+    <div class="nav-section">页面导航</div>
+    <nav class="nav">
+      <a href="../index.html">返回总览</a>
+      <a href="04-技能管理.html">技能管理</a>
+      <a class="active" href="#">远程工具驱动</a>
+      <a href="11-系统管理.html">系统管理</a>
+    </nav>
+  </aside>
+  <main class="main">
+    <section class="page-header">
+      <div>
+        <h2>远程工具执行中心</h2>
+        <p>管理可远程调用的服务器、工具、脚本与 API，支撑分身在外部环境执行任务、获取结果和记录日志。</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn primary">注册服务器</button>
+        <button class="btn">新增工具</button>
+      </div>
+    </section>
+
+    <section class="grid cols-4">
+      <div class="card kpi"><span class="label">已注册服务器</span><span class="value">27</span><span class="trend up">测试/预发/生产</span></div>
+      <div class="card kpi"><span class="label">可用工具</span><span class="value">142</span><span class="trend up">脚本/API/MCP</span></div>
+      <div class="card kpi"><span class="label">今日执行次数</span><span class="value">1,908</span><span class="trend up">成功率 96.2%</span></div>
+      <div class="card kpi"><span class="label">超时任务</span><span class="value">14</span><span class="trend warn">需优化重试策略</span></div>
+    </section>
+
+    <section class="grid cols-2" style="margin-top:18px;">
+      <div class="card">
+        <h3>服务器清单</h3>
+        <table class="table">
+          <thead><tr><th>名称</th><th>环境</th><th>连接方式</th><th>状态</th></tr></thead>
+          <tbody>
+            <tr><td>build-server-01</td><td>测试</td><td>SSH</td><td><span class="badge green">在线</span></td></tr>
+            <tr><td>deploy-gateway-02</td><td>预发</td><td>API</td><td><span class="badge green">在线</span></td></tr>
+            <tr><td>prod-release-01</td><td>生产</td><td>MCP</td><td><span class="badge red">受控</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card soft">
+        <h3>工具注册表单</h3>
+        <div class="form-grid">
+          <div class="field"><label>工具名称</label><input value="测试环境部署脚本" /></div>
+          <div class="field"><label>调用方式</label><select><option>SSH 脚本执行</option></select></div>
+          <div class="field"><label>目标服务器</label><select><option>build-server-01</option></select></div>
+          <div class="field"><label>风险等级</label><select><option>中</option></select></div>
+          <div class="field" style="grid-column:1 / -1;"><label>参数说明</label><textarea>branch、build_no、deploy_env、notify_channel</textarea></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid cols-2" style="margin-top:18px;">
+      <div class="card">
+        <h3>执行任务面板</h3>
+        <div class="list">
+          <div class="list-item"><strong>任务：构建 Android 包</strong><small>执行分身：研发分身A ｜ 参数：release/1.2.0 ｜ 状态：运行中</small></div>
+          <div class="list-item"><strong>任务：同步监控规则</strong><small>执行分身：运维分身B ｜ 参数：policy-v3 ｜ 状态：已完成</small></div>
+          <div class="list-item"><strong>任务：生产发布申请</strong><small>执行分身：发布分身 ｜ 状态：等待审批放行</small></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>执行日志</h3>
+        <div class="timeline">
+          <div class="timeline-item"><strong>09:10</strong><small>build-server-01 拉取代码成功</small></div>
+          <div class="timeline-item"><strong>09:11</strong><small>执行 Gradle 构建，预计 6 分钟</small></div>
+          <div class="timeline-item"><strong>09:17</strong><small>构建完成，产物已上传对象存储</small></div>
+          <div class="timeline-item"><strong>09:18</strong><small>自动生成构建报告并提交审批</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:18px;">
+      <h3>安全与超时策略</h3>
+      <div class="grid cols-3">
+        <div class="list-item"><strong>凭据管理</strong><small>统一加密保存，按分身与环境隔离。</small></div>
+        <div class="list-item"><strong>超时重试</strong><small>默认 2 次重试，高风险工具不自动重试。</small></div>
+        <div class="list-item"><strong>审计要求</strong><small>所有远程执行必须记录调用人、分身、参数、日志和结果。</small></div>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

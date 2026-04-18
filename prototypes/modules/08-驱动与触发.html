@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>驱动与触发 - 页面原型</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-badge">08</div><div><h1>驱动与触发</h1><small>IM、邮件、Web、定时、事件</small></div></div>
+    <div class="nav-section">页面导航</div>
+    <nav class="nav">
+      <a href="../index.html">返回总览</a>
+      <a href="07-远程工具驱动.html">远程工具驱动</a>
+      <a class="active" href="#">驱动与触发</a>
+      <a href="09-通知与报告.html">通知与报告</a>
+    </nav>
+  </aside>
+  <main class="main">
+    <section class="page-header">
+      <div>
+        <h2>多渠道驱动与触发配置</h2>
+        <p>统一管理 IM、邮件、语音、Web、定时任务、Webhook 和监控事件触发规则，让分身从被动执行变为主动响应。</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn primary">新增触发器</button>
+        <button class="btn">测试Webhook</button>
+      </div>
+    </section>
+
+    <section class="grid cols-4">
+      <div class="card kpi"><span class="label">启用中的触发器</span><span class="value">74</span><span class="trend up">定时任务占 41%</span></div>
+      <div class="card kpi"><span class="label">IM渠道</span><span class="value">3</span><span class="trend up">飞书 / 钉钉 / 企微</span></div>
+      <div class="card kpi"><span class="label">今日触发次数</span><span class="value">2,604</span><span class="trend up">自动化率持续提升</span></div>
+      <div class="card kpi"><span class="label">异常触发</span><span class="value">8</span><span class="trend warn">主要来自外部Webhook</span></div>
+    </section>
+
+    <section class="grid cols-2" style="margin-top:18px;">
+      <div class="card">
+        <h3>渠道接入状态</h3>
+        <table class="table">
+          <thead><tr><th>渠道</th><th>用途</th><th>状态</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>飞书</td><td>消息驱动 / 通知</td><td><span class="badge green">已接入</span></td><td>支持 @分身 与审批通知</td></tr>
+            <tr><td>钉钉</td><td>消息驱动</td><td><span class="badge green">已接入</span></td><td>支持项目群机器人</td></tr>
+            <tr><td>企业微信</td><td>通知推送</td><td><span class="badge blue">联调中</span></td><td>待配置回调地址</td></tr>
+            <tr><td>邮件</td><td>结果投递</td><td><span class="badge green">已接入</span></td><td>支持周报自动发送</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card soft">
+        <h3>触发器配置</h3>
+        <div class="form-grid">
+          <div class="field"><label>触发类型</label><select><option>定时任务</option><option>Webhook</option><option>IM消息</option></select></div>
+          <div class="field"><label>绑定分身</label><select><option>项目经理分身</option></select></div>
+          <div class="field"><label>cron表达式</label><input value="0 0 9 ? * MON *" /></div>
+          <div class="field"><label>通知渠道</label><select><option>飞书群 + 邮件</option></select></div>
+          <div class="field" style="grid-column:1 / -1;"><label>触发动作说明</label><textarea>每周一 9:00 自动汇总项目进度，生成周报，提交流程审批，通过后推送给相关负责人。</textarea></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid cols-2" style="margin-top:18px;">
+      <div class="card">
+        <h3>定时 / 事件任务列表</h3>
+        <div class="list">
+          <div class="list-item"><strong>每周一 09:00 - 生成项目周报</strong><small>分身：项目经理分身 ｜ 状态：启用中</small></div>
+          <div class="list-item"><strong>监控告警触发 - 分析CPU异常</strong><small>分身：运维分身 ｜ 状态：启用中</small></div>
+          <div class="list-item"><strong>Webhook - 外部系统提交构建请求</strong><small>分身：研发分身 ｜ 状态：启用中</small></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>触发日志</h3>
+        <div class="timeline">
+          <div class="timeline-item"><strong>09:00 周报任务触发</strong><small>成功拉起项目经理分身，开始汇总本周进度。</small></div>
+          <div class="timeline-item"><strong>09:07 告警事件触发</strong><small>运维分身已获取监控上下文并开始排障。</small></div>
+          <div class="timeline-item"><strong>09:15 Webhook 调用失败</strong><small>签名校验未通过，已通知管理员。</small></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>

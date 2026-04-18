@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>增强版 - 提交审批弹窗</title><link rel="stylesheet" href="../assets/enhanced.css" /></head>
+<body>
+<div class="main" style="max-width:980px;margin:0 auto;padding-top:40px;">
+  <section class="page-header"><div><h2>弹窗 Mock · 提交审批</h2><p>展示交付物进入审批前的字段确认、风险判定和审批规则。</p></div><div class="header-actions"><a class="btn" href="enhanced-06-交付物审批.html">返回模块页</a></div></section>
+  <div class="card" style="max-width:860px;margin:0 auto;">
+    <h3>提交审批</h3>
+    <div class="form-grid">
+      <div class="field"><label>交付物名称 *</label><input value="企业AI自动化平台一期PRD终稿" /></div>
+      <div class="field"><label>交付物类型 *</label><select><option>文档</option></select></div>
+      <div class="field"><label>来源任务 *</label><select><option>完成任务中心与审批流设计</option></select></div>
+      <div class="field"><label>风险等级 *</label><select><option>中</option></select></div>
+      <div class="field"><label>审批规则</label><select><option>多数通过</option></select></div>
+      <div class="field"><label>是否通过后归档知识库</label><select><option>是</option></select></div>
+      <div class="field" style="grid-column:1 / -1;"><label>提交流说明</label><textarea>请评审 PRD 结构完整性、字段定义合理性和可研发落地程度。</textarea></div>
+    </div>
+    <div class="callout" style="margin-top:14px;">规则：高风险交付物必须追加人工审批人；若未选择来源任务，不允许提交审批。</div>
+    <div class="header-actions" style="margin-top:16px;"><button class="btn primary">确认提交</button><button class="btn">保存草稿</button><button class="btn danger">取消</button></div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>任务中心 - 页面原型</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-badge">02</div><div><h1>任务中心</h1><small>项目、任务、分发、状态流转</small></div></div>
+    <div class="nav-section">页面导航</div>
+    <nav class="nav">
+      <a href="../index.html">返回总览</a>
+      <a href="01-员工与分身管理.html">员工与分身管理</a>
+      <a class="active" href="#">任务中心</a>
+      <a href="06-交付物审批.html">交付物审批</a>
+    </nav>
+  </aside>
+  <main class="main">
+    <section class="page-header">
+      <div>
+        <h2>项目任务中枢</h2>
+        <p>展示项目接入、任务拆解、智能分派、状态追踪、优先级与依赖管理，是整个平台的核心调度入口。</p>
+      </div>
+      <div class="header-actions">
+        <button class="btn primary">创建项目</button>
+        <button class="btn">AI拆解任务</button>
+      </div>
+    </section>
+
+    <section class="grid cols-4">
+      <div class="card kpi"><span class="label">进行中项目</span><span class="value">38</span><span class="trend up">本周新增 5</span></div>
+      <div class="card kpi"><span class="label">运行中任务</span><span class="value">426</span><span class="trend up">自动执行占比 61%</span></div>
+      <div class="card kpi"><span class="label">阻塞任务</span><span class="value">17</span><span class="trend warn">需人工介入</span></div>
+      <div class="card kpi"><span class="label">按时完成率</span><span class="value">93%</span><span class="trend up">较上月 +4%</span></div>
+    </section>
+
+    <section class="grid cols-2" style="margin-top:18px;">
+      <div class="card hero">
+        <h3>项目概览：企业AI自动化平台一期</h3>
+        <p style="margin-bottom:14px;">负责人：PMO-李倩 ｜ 关联分身：项目经理分身 / 架构分身 / 开发分身 / 测试分身</p>
+        <div class="progress"><span style="width:68%"></span></div>
+        <div class="grid cols-3" style="margin-top:14px;">
+          <div><div class="badge blue">需求分析</div><p style="margin-top:8px;">已完成</p></div>
+          <div><div class="badge purple">开发实现</div><p style="margin-top:8px;">进行中</p></div>
+          <div><div class="badge orange">交付审批</div><p style="margin-top:8px;">待进入</p></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>AI任务拆解结果</h3>
+        <div class="list">
+          <div class="list-item"><strong>T-101 设计员工与分身管理模块</strong><small>建议分配：架构分身A ｜ 优先级：高 ｜ 依赖：无</small></div>
+          <div class="list-item"><strong>T-102 构建任务中心核心流程</strong><small>建议分配：项目管理分身B ｜ 优先级：高 ｜ 依赖：T-101</small></div>
+          <div class="list-item"><strong>T-103 设计审批流与知识归档</strong><small>建议分配：流程分身C ｜ 优先级：中 ｜ 依赖：T-102</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:18px;">
+      <h3>任务看板</h3>
+      <div class="kanban">
+        <div class="kanban-col">
+          <h4>待处理（12）</h4>
+          <div class="list-item"><strong>接入飞书消息驱动</strong><small>P0 ｜ 指派给：集成分身</small></div>
+          <div class="list-item"><strong>定义角色权限模型</strong><small>P0 ｜ 指派给：平台分身</small></div>
+        </div>
+        <div class="kanban-col">
+          <h4>进行中（24）</h4>
+          <div class="list-item"><strong>研发规范知识库导入</strong><small>执行人：知识分身</small></div>
+          <div class="list-item"><strong>远程部署脚本注册</strong><small>执行人：运维分身</small></div>
+        </div>
+        <div class="kanban-col">
+          <h4>已完成（51）</h4>
+          <div class="list-item"><strong>员工目录同步接口</strong><small>已通过评审，待归档</small></div>
+          <div class="list-item"><strong>项目模板初始化</strong><small>已归档知识库</small></div>
+        </div>
+        <div class="kanban-col">
+          <h4>阻塞（3）</h4>
+          <div class="list-item"><strong>生产发布工具授权</strong><small>阻塞原因：等待安全审批</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid cols-2" style="margin-top:18px;">
+      <div class="card soft">
+        <h3>任务详情抽屉</h3>
+        <div class="list">
+          <div class="list-item"><strong>任务编号：T-203</strong><small>标题：搭建审批流引擎对接层</small></div>
+          <div class="list-item"><strong>执行策略</strong><small>先查询流程规范记忆 → 检索审批标准知识库 → 调用流程引擎技能 → 必要时拉起子Agent评审接口设计</small></div>
+          <div class="list-item"><strong>任务依赖</strong><small>依赖 T-198「工作流对象模型设计」完成后自动开始</small></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>分发规则</h3>
+        <table class="table">
+          <thead><tr><th>任务类型</th><th>优先分身</th><th>兜底策略</th></tr></thead>
+          <tbody>
+            <tr><td>研发编码</td><td>研发分身模板</td><td>调用代码子Agent集群</td></tr>
+            <tr><td>文档输出</td><td>文档分身</td><td>调用写作技能</td></tr>
+            <tr><td>审批任务</td><td>评审分身池</td><td>人工审批人补位</td></tr>
+            <tr><td>运维告警</td><td>SRE分身</td><td>多分身协作会诊</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>
