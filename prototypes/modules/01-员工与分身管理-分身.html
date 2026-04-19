@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>员工与分身管理-分身</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="logo">企业AI自动化平台</div>
+      <nav>
+        <div class="nav-group">
+          <div class="nav-title active">员工与分身</div>
+          <a class="nav-sub" href="01-员工与分身管理.html">员工</a>
+          <a class="nav-sub active" href="01-员工与分身管理-分身.html">分身</a>
+        </div>
+        <a href="02-任务中心.html">任务中心</a>
+        <a href="03-知识库.html">知识库</a>
+        <a href="04-技能管理.html">技能管理</a>
+        <a href="05-分身协作.html">分身协作</a>
+        <a href="06-交付物审批.html">交付物审批</a>
+        <a href="07-远程工具驱动.html">远程工具驱动</a>
+        <a href="08-驱动与触发.html">驱动与触发</a>
+        <a href="09-通知与报告.html">通知与报告</a>
+        <a href="11-系统管理.html">系统管理</a>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <section class="page-header">
+        <div>
+          <h1>分身</h1>
+          <p>用于查看分身信息、检索分身、管理分身配置与状态。</p>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>分身操作</h2>
+          <div class="actions">
+            <button>新增分身</button>
+            <button>批量授权</button>
+            <button>导出列表</button>
+            <button>模板导入</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>分身搜索结果</h2>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>分身名称</th>
+              <th>所属员工</th>
+              <th>分身类型</th>
+              <th>模型策略</th>
+              <th>权限等级</th>
+              <th>状态</th>
+              <th>最近活跃</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><input type="text" placeholder="输入分身名称" /></td>
+              <td><input type="text" placeholder="输入所属员工" /></td>
+              <td><input type="text" placeholder="输入分身类型" /></td>
+              <td><input type="text" placeholder="输入模型策略" /></td>
+              <td>
+                <select>
+                  <option>全部</option>
+                  <option>低</option>
+                  <option>中</option>
+                  <option>高</option>
+                </select>
+              </td>
+              <td>
+                <select>
+                  <option>全部</option>
+                  <option>启用</option>
+                  <option>停用</option>
+                </select>
+              </td>
+              <td><input type="text" placeholder="输入活跃时间" /></td>
+              <td><button>搜索</button></td>
+            </tr>
+            <tr>
+              <td>平台研发分身A</td>
+              <td>张晨</td>
+              <td>研发型</td>
+              <td>高推理</td>
+              <td>中</td>
+              <td>启用</td>
+              <td>今天 11:20</td>
+              <td>查看 / 编辑</td>
+            </tr>
+            <tr>
+              <td>项目经理分身</td>
+              <td>李倩</td>
+              <td>管理型</td>
+              <td>标准策略</td>
+              <td>中</td>
+              <td>启用</td>
+              <td>今天 10:48</td>
+              <td>查看 / 编辑</td>
+            </tr>
+            <tr>
+              <td>运维分身</td>
+              <td>王涛</td>
+              <td>运维型</td>
+              <td>执行优先</td>
+              <td>高</td>
+              <td>停用</td>
+              <td>昨天 18:10</td>
+              <td>查看 / 编辑</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
